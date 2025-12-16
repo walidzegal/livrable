@@ -1,0 +1,8 @@
+
+===================================================
+=== Résumé global UC + QuAnCO (toutes zones) ===
+===================================================
+Nombre total de zones traitées : 18
+Coût total global : 55,890,384,642.472
+Temps total de calcul : 194.49 secondes
+===================================================
